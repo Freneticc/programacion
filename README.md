@@ -12,7 +12,7 @@ Repositorio que contiene los ejercicios del módulo de Programación.
 | Carpeta | Contenido |
 |---|---|
 | src/programacion/UT01/ | Ejercicios de introducción a Python. |
-| src/programacion/UT02/ | Ejercicios de estructuras de control y excepciones. |
+| src/programacion/UT02/ | Ejercicios de estructuras de control, excepciones y números pares. |
 
 ## Ejecución
 
