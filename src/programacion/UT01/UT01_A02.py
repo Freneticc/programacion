@@ -18,3 +18,4 @@ print("Sistema:", platform.system(), platform.release())
 # (.venv) PS C:\Users\luisj\Desktop\mi_proyecto> 
 
 #Sí, se ha utilizado el mismo intérprete de Python en las dos ejecuciones, porque ambas utilizan el mismo entorno virtual del proyecto (.venv). Por eso, el programa se ejecuta con la misma versión de Python y las mismas dependencias.
+#Fin del ejercicio
