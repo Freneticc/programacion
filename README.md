@@ -23,7 +23,7 @@ Repositorio que contiene los ejercicios y prácticas del módulo de **Programaci
 | `src/programacion/UT01/` | Ejercicios de introducción a Python. |
 | `src/programacion/UT02/` | Ejercicios de estructuras de control, excepciones, bucles y números pares. |
 
-Editado desde la web de GitHub
+Editado desde la web de GitHub A
 
 ## 🚀 Ejecución
 
