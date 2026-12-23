@@ -25,6 +25,8 @@ Repositorio que contiene los ejercicios y prácticas del módulo de **Programaci
 
 Editado desde la web de GitHub
 
+hola
+
 ## 🚀 Ejecución
 
 1. **Crear el entorno virtual** *(en la raíz del proyecto)*:
