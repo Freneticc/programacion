@@ -11,29 +11,11 @@
 # h) comparaciones -> and -> or : cortocircuito, 1/0 no se evalúa = True
 # i) 2 ** -1                 : 0.5
 
-print(5 + 3 * 2 ** 2)
-print((5 + 3) * 2 ** 2)
-print(17 // 5 * 5 + 17 % 5)
-print(-9 // 4, -9 % 4)
-print(not 3 > 2 or 1 == 1.0)
-print(4 > 2 > 1)
-print("casa" < "Casa")
-print(3 > 2 and "a" in "hola" or 1 / 0 > 0)
-print(2 ** -1)
-
 # PARTE B
-anio = 2024
+anio = int(input("Introduce un año: "))
 es_bisiesto = (anio % 4 == 0 and anio % 100 != 0) or anio % 400 == 0
-print(anio, es_bisiesto)
 
-anio = 2000
-es_bisiesto = (anio % 4 == 0 and anio % 100 != 0) or anio % 400 == 0
-print(anio, es_bisiesto)
-
-anio = 1900
-es_bisiesto = (anio % 4 == 0 and anio % 100 != 0) or anio % 400 == 0
-print(anio, es_bisiesto)
-
-anio = 2026
-es_bisiesto = (anio % 4 == 0 and anio % 100 != 0) or anio % 400 == 0
-print(anio, es_bisiesto)
+if es_bisiesto:
+    print(f"{anio}: es bisiesto")
+else:
+    print(f"{anio}: no es bisiesto")
